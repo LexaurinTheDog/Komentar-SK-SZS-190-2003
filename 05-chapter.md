@@ -1,0 +1,40 @@
+## Kapitola 05
+
+### § 72k
+
+**Doslovné znenie:**
+> Prechodné ustanovenie k úpravám účinným od 15. novembra 2022
+>
+> V konaní o vydanie povolenia na prepravu zbraní a streliva začatom pred 15. novembrom 2022, ktoré nebolo právoplatne skončené, sa postupuje podľa predpisov účinných do 14. novembra 2022.
+
+Ustanovenie § 72k rieši intertemporálny (medzičasový) konflikt medzi starou a novou právnou úpravou pri prechode do účinnosti novely, ktorá sa dotkla úpravy povoľovania prepravy zbraní a streliva s účinnosťou od 15. novembra 2022. Zákonodarca tu volí klasický legislatívno-technický nástroj – prechodné ustanovenie s pravidlom "ex nunc" pre nezačaté konania a "dokončenie podľa pôvodných predpisov" pre konania rozbehnuté.
+
+Z textu vyplýva jednoznačné pravidlo: rozhodujúcim kritériom pre voľbu aplikovateľného právneho režimu nie je dátum vydania rozhodnutia ani dátum podania žiadosti sám osebe, ale skutočnosť, či konanie o vydanie povolenia na prepravu zbraní a streliva bolo k rozhodnému dátumu (15. november 2022) právoplatne skončené. Ak konanie začalo pred týmto dátumom a k 14. novembru 2022 (vrátane) nebolo právoplatne ukončené, správny orgán (spravidla útvar Policajného zboru príslušný podľa § 65 a nasl. zákona) v ňom pokračuje a rozhoduje podľa právnej úpravy účinnej do 14. novembra 2022 – teda podľa "starého" znenia relevantných ustanovení upravujúcich prepravu zbraní a streliva, nie podľa novelizovaného textu.
+
+Praktický význam tohto pravidla spočíva v ochrane legitímnych očakávaní žiadateľa, ktorý podal žiadosť za účinnosti pôvodnej právnej úpravy a mohol dôvodne očakávať, že jeho žiadosť bude posúdená podľa vtedy platných podmienok (napríklad rozsahu požadovaných dokladov, náležitostí žiadosti či lehôt). Súčasne ustanovenie zabraňuje situácii, keď by prebiehajúce konanie muselo byť "prekvalifikované" na nový právny režim v jeho priebehu, čo by spôsobovalo právnu neistotu, procesné komplikácie a potenciálne aj nutnosť opakovaného dopĺňania podkladov. Pojem "právoplatne skončené" je potrebné vykladať v zmysle všeobecných procesných predpisov (najmä zákona č. 71/1967 Zb. o správnom konaní – správny poriadok) tak, že rozhodnutie nadobudlo právoplatnosť, teda uplynula odvolacia lehota bez podania odvolania alebo bolo o odvolaní právoplatne rozhodnuté. Ak by konanie bolo právoplatne skončené pred 15. novembrom 2022, ustanovenie § 72k sa naň nevzťahuje a otázka intertemporality sa nekladie – vec je vybavená. Ak by naopak konanie začalo až po 15. novembri 2022, aplikuje sa bez ďalšieho nová (novelizovaná) právna úprava, keďže prechodné ustanovenie dopadá výlučne na konania začaté pred týmto dátumom.
+
+### § 73
+
+**Doslovné znenie:**
+> Zrušovacie ustanovenia
+>
+> Zrušuje sa zákon Národnej rady Slovenskej republiky č. 246/1993 Z. z. o zbraniach a strelive v znení zákona Národnej rady Slovenskej republiky č. 284/1995 Z. z., nálezu Ústavného súdu č. 209/1998 Z. z., zákona č. 79/2000 Z. z. a čl. IV zákona č. 418/2002 Z. z.
+
+Ustanovenie § 73 predstavuje derogačnú (zrušovaciu) normu, ktorá je nevyhnutnou súčasťou prijatia nového komplexného kódexu upravujúceho oblasť zbraní a streliva. Zákon č. 190/2003 Z. z. nahradzuje dovtedy platnú a účinnú právnu úpravu obsiahnutú v zákone Národnej rady Slovenskej republiky č. 246/1993 Z. z. o zbraniach a strelive, a to vrátane všetkých jeho následných zmien a doplnení, ktoré sú v texte taxatívne vymenované.
+
+Legislatívno-technicky ide o štandardný postup, keď derogačné ustanovenie neruší len pôvodný text zákona v jeho pôvodnom (prvotnom) znení, ale explicitne aj celý reťazec noviel a iných právnych aktov, ktorými bol pôvodný predpis v priebehu času menený – konkrétne novelu vykonanú zákonom Národnej rady Slovenskej republiky č. 284/1995 Z. z., zásah do právnej úpravy vykonaný nálezom Ústavného súdu Slovenskej republiky č. 209/1998 Z. z. (ktorým ústavný súd vyslovil nesúlad určitých ustanovení pôvodného zákona s ústavou, resp. zrušil ich), ďalej novelu vykonanú zákonom č. 79/2000 Z. z. a napokon zmenu vykonanú čl. IV zákona č. 418/2002 Z. z. Táto dôsledná enumerácia má význam z hľadiska právnej istoty a prehľadnosti – vylučuje pochybnosti o tom, či niektorá časť pôvodnej úpravy (napríklad v znení niektorej z čiastkových noviel) prípadne "prežíva" popri novom zákone.
+
+Praktický dôsledok § 73 spočíva v tom, že dňom nadobudnutia účinnosti zákona č. 190/2003 Z. z. (t. j. 1. januára 2004, ako vyplýva z ustanovenia o účinnosti) stráca zákon č. 246/1993 Z. z. v celom rozsahu platnosť a účinnosť a všetky právne vzťahy v oblasti nadobúdania, držania, nosenia, prechovávania a inej dispozície so zbraňami a strelivom, ako aj výkonu verejnej správy na tomto úseku, sa od uvedeného dátumu spravujú výlučne novým zákonom (s výnimkou prechodných ustanovení, ktoré určujú osobitný režim pre vzťahy vzniknuté pred účinnosťou nového zákona, napríklad pokiaľ ide o platnosť už vydaných zbrojných preukazov, zbrojných licencií či povolení). Zrušenie starého zákona ako celku tiež znamená, že zanikajú všetky vykonávacie predpisy vydané na jeho základe, pokiaľ neboli osobitne "prevzaté" alebo nahradené novou vykonávacou vyhláškou k zákonu č. 190/2003 Z. z.
+
+### § 74
+
+**Doslovné znenie:**
+> Zrušovacie ustanovenie účinné od 17. januára 2020
+>
+> Zrušuje sa vyhláška Úradu pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky č. 169/2015 Z. z. o technickom postupe pri úprave zbrane kategórie A, kategórie B alebo kategórie C na expanznú zbraň kategórie D.
+
+Ustanovenie § 74 je ďalším príkladom derogačnej normy, tentoraz doplnenej do zákona neskoršou novelizáciou s vlastnou, samostatne určenou účinnosťou (17. január 2020), ktorá sa odlišuje od všeobecnej účinnosti zákona č. 190/2003 Z. z. Takéto časovo posunuté zrušovacie ustanovenia sú legislatívne bežné vtedy, keď zákonodarca reaguje na zmenu koncepcie právnej úpravy istej čiastkovej otázky – v tomto prípade technického postupu pri úprave (deaktivácii, resp. konverzii) zbraní kategórie A, B alebo C na expanznú zbraň kategórie D, teda na zbraň schopnú vystreľovať iba slepé, dráždivé alebo iné náboje bez strely, a nie klasické strelivo.
+
+Predmetom zrušenia je vyhláška Úradu pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky č. 169/2015 Z. z., ktorá do 16. januára 2020 upravovala podrobný technický postup, akým spôsobom a za akých podmienok sa vykonáva úprava (konverzia) strelnej zbrane vyššej kategórie nebezpečnosti (A, B alebo C) na expanznú zbraň kategórie D. Zrušenie tejto vykonávacej vyhlášky súvisí s prijatím novej právnej úpravy tejto problematiky – typicky v dôsledku harmonizácie s technickými požiadavkami vyplývajúcimi z práva Európskej únie (napríklad z vykonávacieho nariadenia Komisie (EÚ) 2018/337, ktorým sa mení vykonávacie nariadenie (EÚ) 2015/2403 stanovujúce spoločné usmernenia týkajúce sa noriem a techník na znehodnocovanie palných zbraní), pričom obdobná problematika technických podmienok konverzie zbraní môže byť po zrušení vyhlášky riešená priamo v texte zákona, v inom vykonávacom predpise, alebo priamym odkazom na uvedené nariadenie EÚ, ktoré je záväzné a priamo aplikovateľné vo všetkých členských štátoch bez potreby transpozičného vnútroštátneho predpisu v pôvodnom rozsahu.
+
+Praktický dôsledok § 74 spočíva v tom, že od 17. januára 2020 sa subjekty, ktoré vykonávajú úpravu (konverziu) zbraní kategórie A, B alebo C na expanznú zbraň kategórie D (typicky oprávnené osoby s príslušným oprávnením, napríklad zbrojári alebo iné odborne spôsobilé subjekty), už nemôžu spoliehať na technický postup upravený v pôvodnej vyhláške č. 169/2015 Z. z., ale musia postupovať podľa aktuálne platnej právnej úpravy – ktorou je predovšetkým priamo záväzné nariadenie EÚ upravujúce normy a techniky znehodnocovania a konverzie palných zbraní, prípadne nadväzujúce vnútroštátne predpisy vydané po zrušení pôvodnej vyhlášky. Z hľadiska systematiky zákona ide o dokladovanie skutočnosti, že aj v priebehu existencie zákona č. 190/2003 Z. z. dochádzalo k priebežným čiastkovým zmenám vykonávacích predpisov v nadväznosti na vývoj práva Európskej únie v oblasti kontroly nadobúdania a držby zbraní.
