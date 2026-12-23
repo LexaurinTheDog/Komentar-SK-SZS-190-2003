@@ -4,12 +4,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 7. 2025**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 11. 2026**). Komentár bol aktualizovaný na znenie účinné od 1. 11. 2026; prepracované boli ustanovenia § 17 a § 22. Ku dňu aktualizácie nie je na Slov-Lexe evidované žiadne budúce znenie. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
 
 ## Základné údaje
 
 - **Číslo:** 190/2003 Z. z., **Účinnosť od:** 1. januára 2004
-- **Konsolidované znenie k:** 1. 7. 2025, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2003/190/20250701.html)
+- **Konsolidované znenie k:** 1. 11. 2026, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2003/190/20261101.html)
 
 ## Metóda
 
