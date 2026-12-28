@@ -127,6 +127,14 @@ Osobitne významné sú písmená j), k) a l), ktoré riešia tzv. konverzie zbr
 
 Odsek 3 vymedzuje zakázané strelivo – ide predovšetkým o strely so zvýšeným zraňujúcim alebo prenikavým účinkom (priebojné, výbušné, zápalné strely, strela s elektrickým impulzom, špeciálna strela), ako aj o expanzné strelivo do krátkych guľových zbraní mimo športového použitia. Odsek 4 uzatvára okruh kategórie A zakázaným doplnkom zbrane, čím sa rozumie tlmič hluku výstrelu nespĺňajúci technické podmienky osobitného predpisu – legálne tlmiče (odnímateľné aj neodnímateľné) spĺňajúce tieto podmienky sú naopak zaradené do kategórií B, C alebo D podľa toho, s akou zbraňou sú spojené (§ 5 ods. 1 písm. j) a k), § 6 ods. 1 písm. h)).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urto/5/2014](https://www.nsud.sk/data/att/239/625247.041605.pdf) — 1. 7. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-5-2014.md)
+  > „Obušok popísaný v bode III. skutkovej vety rozsudku Krajinského súdu v Korneuburgu … by nebolo možné zaradiť do žiadneho druhu zakázaných zbraní uvedených v kategórii A § 4 ods. 2 zákona č. 190/2003 Z. z. v znení neskorších predpisov o strelných zbraniach a strelive a o zmene a doplnení niektorých zákonov. Držba alebo vlastnenie takej zbrane by nebola podľa slovenského právneho poriadku ani priestupkom. Do úvahy by to prichádzalo, len ak by išlo o zbraň využívajúcu elektrické napätie alebo elektrický prúd na zasiahnutie človeka alebo zvieraťa.“
+- *NS SR* [3Tdo/45/2013](https://www.nsud.sk/data/att/c97/630551.ff2f3a.pdf) — 20. 11. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Tdo-45-2013.md)
+  > „Je pravdou, že v čase rozhodovania okresného súdu o predmetnom skutku nadobudla účinnosť novela zákona č. 92/2010 Z. z., podľa ktorej vojenské strelivo bolo vypustené z kategórie zakázaného streliva. Okresný súd mal teda podľa správnosti použiť toto znenie zákona, nakoľko bolo pre obvineného priaznivejšie.“
+  *Poznámka:* Týka sa vymedzenia zakázaného streliva v § 4 ods. 3 a jeho zmeny novelou č. 92/2010 Z. z.
+
 ### § 5
 
 **Doslovné znenie:**
@@ -459,6 +467,16 @@ Medzi materiálne predpoklady patrí predovšetkým bezúhonnosť a spoľahlivos
 
 Osobitne významné je písmeno h) – požiadavka preukázania potreby držať alebo nosiť zbraň a strelivo v samotnom konaní o vydanie preukazu. Táto podmienka odlišuje slovenský (a stredoeurópsky) regulačný model od modelov, kde je nadobudnutie zbrane právom bez potreby preukazovania konkrétneho dôvodu – zákonodarca tu vyžaduje, aby žiadateľ preukázal legitímny záujem (napríklad poľovníctvo, športovú streľbu, výkon zamestnania alebo konkrétne odôvodnenú potrebu ochrany osoby a majetku), nie iba formálne splnenie ostatných podmienok. Miesto pobytu na území Slovenskej republiky (písmeno g) je procesnou podmienkou nevyhnutnou pre určenie príslušnosti policajného útvaru a pre možnosť efektívneho výkonu dozoru nad držiteľom preukazu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/39/2017](https://obcan.justice.sk/content/public/item/4dcb67f9-897d-4f8f-9249-c27cb75b61d8) — 8. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-39-2017.md)
+  > „Vo vzťahu k zákonu č. 190/2003 Z.z. bola požiadavka bezúhonnosti jednou z podmienok pre vydanie zbrojného preukazu (§ 16 písm. d/ zákona č. 190/2003 Z.z.). Pokiaľ teda žalobca podmienku bezúhonnosti právoplatným odsúdením (čo nebolo sporné) prestal spĺňať, bol daný dôvod na odňatie zbrojného preukazu.“
+  >
+  > „Najvyšší súd zdôrazňuje, že na účely odňatia zbrojného preukazu pôjde o trestné činy spáchané násilím, so zbraňou, ktorých objektom bol život, alebo zdravie, prípadne boli spáchané pod vplyvom návykovej látky, pri ktorých nie je žiadúce, aby páchatelia týchto trestných činov na účel vydania zbrojného preukazu alebo zbrojnej licencie boli bezúhonní, a to aj s prihliadnutím na účel zákona č. 190/2003 Z.z.“
+- *NS SR* [1Sžd/40/2012](https://obcan.justice.sk/content/public/item/25787c14-fadc-4f40-b668-84cef1ca39fa) — 14. 5. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžd-40-2012.md)
+  > „Už samotné tieto rozpory, ktoré žalobca ani v odvolacom správnom konaní, ba ani v preskúmavacom súdnom konaní, neodstránil a dostatočne nevysvetlil, sú podľa názoru odvolacieho súdu dôvodom k tomu, aby správne orgány odôvodnenie potreby žalobcu nosiť zbraň považovali za nedôveryhodné, a teda aby ho vyhodnotili ako také, ktoré neodôvodňuje potrebu žalobcu držať zbraň (§ 16 písm. h/ zákona č. 190/2003 Z. z.).“
+  *Poznámka:* Rozpory medzi uvádzanými dôvodmi potreby nosiť zbraň (podnikateľská činnosť) a zisteniami daňového úradu.
+
 ### § 17
 
 **Doslovné znenie:**
@@ -549,3 +567,8 @@ Paragraf 19 obsahuje jadro bezpečnostného posúdenia žiadateľa o zbrojný pr
 Písmeno b) doplnkovo rozširuje okruh vylučujúcich odsúdení na akýkoľvek iný trestný čin (nespadajúci pod výpočet v písmene a), pokiaľ bol spáchaný so zbraňou, násilím, hrozbou bezprostredného násilia, hrozbou inej ťažkej ujmy alebo s použitím nátlaku – týmto sa zachytávajú aj prípady, keď síce konkrétna skutková podstata trestného činu sama osebe nemá povahu násilného alebo so zbraňou súvisiaceho trestného činu, avšak spôsob jeho spáchania (modus operandi) preukazuje ochotu páchateľa použiť násilie alebo zbraň, čo je z hľadiska rizika zneužitia zbrane rovnako relevantné ako samotná právna klasifikácia činu.
 
 Odsek 2 vymedzuje druhú, samostatnú podmienku – spoľahlivosť – ktorá zachytáva riziká nedosahujúce úroveň trestného odsúdenia, ale napriek tomu relevantné z hľadiska bezpečného zaobchádzania so zbraňou. Ide o širšiu a pružnejšiu kategóriu než bezúhonnosť: zahŕňa podmienečne zastavené trestné stíhanie bez následného osvedčenia (písmeno a), preukázateľné nadmerné požívanie alkoholu alebo omamných a psychotropných látok (písmená b) a c), opakované priestupky v oblasti verejného poriadku, alkoholizmu, občianskeho spolunažívania s násilným prvkom, poľovníctva a rybárstva alebo extrémizmu a diváckeho násilia v posledných dvoch rokoch (písmená d) a e), a napokon všeobecnú, subsidiárnu klauzulu v písmene f) – zistenie útvaru Policajného zboru, že osoba nedáva záruku, že zbraň nezneužije. Táto posledná klauzula funguje ako bezpečnostná poistka pokrývajúca situácie, ktoré nezapadajú do žiadnej z predchádzajúcich konkrétnych kategórií, avšak z policajných zistení (napríklad z operatívnej činnosti alebo z iných konaní) vyplýva reálne riziko zneužitia zbrane – ide teda o typický príklad neurčitého právneho pojmu, ktorého naplnenie podlieha správnej úvahe príslušného útvaru a následnému súdnemu prieskumu v rámci opravných prostriedkov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/39/2017](https://obcan.justice.sk/content/public/item/4dcb67f9-897d-4f8f-9249-c27cb75b61d8) — 8. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-39-2017.md)
+  > „Najvyšší súd zastáva názor, že odňatie zbrojného preukazu nie je sankciou, a teda v danom prípade uloženie trestu v trestnom konaní a súčasne odňatie zbrojného preukazu v konaní administratívnom z dôvodu právoplatného odsúdenia za trestný čin taxatívne vymedzený v § 19 ods. 1 písm. a/ zákona č. 190/2003 Z.z. bolo možné. Jedná sa totiž o opatrenie administratívnej povahy k prijatiu ktorého pristúpi správny orgán po tom, čo má bezpečne preukázané, že sa držiteľ zbrojného preukazu dopustil konania zakladajúceho dôvod na odňatie zbrojného preukazu.“

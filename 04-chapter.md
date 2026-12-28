@@ -315,6 +315,12 @@ Písmeno c) postihuje omeškanie s predložením zbrane na zaevidovanie, písmen
 
 Odsek 2 stanovuje trojstupňové sadzby pokút odstupňované podľa závažnosti priestupku (od 663 eur do 1 600 eur v riadnom konaní), pričom pri každej sadzbe zákon súčasne určuje aj nižšie horné hranice pre zjednodušené formy konania - rozkazné konanie a blokové konanie na mieste, čo umožňuje rýchle vybavenie menej sporných priestupkov bez potreby formálneho správneho konania. Odsek 3 zveruje prejednávanie priestupkov výlučne policajnému útvaru, čo korešponduje s jeho postavením ako primárneho výkonného orgánu dozoru podľa § 67. Odsek 4 subsidiárne odkazuje na všeobecný predpis o priestupkoch, ktorý sa uplatní na otázky neupravené osobitne týmto zákonom (napríklad procesné otázky priestupkového konania, zásady ukladania sankcií, premlčanie zodpovednosti za priestupok).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Tdo/53/2017](https://www.nsud.sk/data/att/0c1/646758.94fa26.pdf) — 13. 12. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Tdo-53-2017.md)
+  > „Ak sa obvinený dožaduje jeho právnej kvalifikácie ako priestupku, žiada vlastne aplikáciu princípu ultima ratio v danom prípade. Z recentnej judikatúry najvyššieho súdu však vyplýva, že ak páchateľ svojim konaním naplní zákonné znaky skutkovej podstaty trestného činu, je povinnosťou orgánov činných v trestnom konaní a súdu vyvodiť trestnoprávnu zodpovednosť postupom podľa Trestného poriadku.“
+  *Poznámka:* K vzťahu priestupku podľa § 69 a trestného činu nedovoleného ozbrojovania.
+
 ### § 70
 **Doslovné znenie:**
 > TRINÁSTA ČASŤ
@@ -428,6 +434,15 @@ Ustanovenie § 72b predstavuje druhú, časovo presne vymedzenú amnestiu na nel
 Mechanizmus zániku trestnosti (odsek 1) a následného zaevidovania zbrane po overení, že ňou nebol spáchaný trestný čin (odsek 2), je vecne totožný s postupom podľa § 72a, avšak so zavedením novej alternatívy pre osobu, ktorá si zbraň sama zaevidovať nechce alebo nemôže (napríklad nespĺňa podmienky pre vydanie zbrojného preukazu) - podľa odseku 4 môže v lehote dvoch mesiacov od oznámenia, že zbraňou nebol spáchaný trestný čin, previesť vlastníctvo zbrane na inú osobu spĺňajúcu zákonné podmienky, čím sa vyhne prepadnutiu zbrane v prospech štátu. Až pri nevyužití ani možnosti zaevidovania, ani možnosti prevodu vlastníctva v stanovenej lehote sa zbraň stáva majetkom štátu.
 
 Odsek 3 rieši osobitne osud odovzdaného streliva - to je možné nadobudnúť späť do vlastníctva za podmienky splnenia požiadaviek § 12 (všeobecné podmienky nadobúdania streliva), pričom jeho kategorizáciu vykoná odborným vyjadrením špecializovaný útvar ministerstva, čo má zabezpečiť, že do obehu sa vráti len strelivo správne zaradené do príslušnej kategórie zodpovedajúcej oprávneniu jeho držiteľa. Táto druhá amnestia tak v porovnaní s prvou ponúka väčšiu flexibilitu riešenia (možnosť prevodu vlastníctva popri zaevidovaní) a rozširuje vecný záber aj o strelivo, čo svedčí o postupnom zdokonaľovaní legislatívnej techniky amnestijných ustanovení na základe skúseností s ich predchádzajúcou aplikáciou.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2TdoV/3/2015](https://www.nsud.sk/data/att/998/614322.c2c540.pdf) — 16. 7. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2TdoV-3-2015.md)
+  > „Neobstojí ani tvrdenie obvineného o zániku trestnosti činu, pretože tzv. zbraňová amnestia, na ktorú dovolateľ poukazuje a ktorá v zmysle § 72b zák. č. 190/2003 Z. z. o strelných zbraniach a strelive trvala od 1. novembra 2009 do 31. mája 2010 sa na tento druh zbrane nevzťahovala. Ručné granáty tohto typu (RG -4) patria medzi vojenský materiál a používajú sa výhradne v ozbrojených silách a zboroch. Ich legálne nadobudnutie nepovolanými osobami nie je možné. Okrem toho nebola splnená ďalšia z podmienok zániku trestnosti činu nedovoleného ozbrojovania - dobrovoľné odovzdanie do úschovy.“
+- *NS SR* [3Tdo/45/2013](https://www.nsud.sk/data/att/c97/630551.ff2f3a.pdf) — 20. 11. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Tdo-45-2013.md)
+  > „Uvedené ustanovenia nebolo možné vo vzťahu ku konaniu obvineného použiť, nakoľko strelivo bolo zaistené pri domovej prehliadke … t. j pred nadobudnutím účinnosti uvedeného zákona.“
+  >
+  > „Zároveň najvyšší súd považuje za potrebné poznamenať, že v prípade, ak by bol aj skutok spáchaný v čase, keď platila zbraňová amnestia, vydanie predmetných vecí počas domovej prehliadky na základe výzvy uskutočnenej príslušníkmi Policajného zboru v zmysle § 104 Tr. por. nemožno zamieňať so splnením podmienok stanovených pre zbraňovú amnestiu.“
 
 ### § 72c
 **Doslovné znenie:**

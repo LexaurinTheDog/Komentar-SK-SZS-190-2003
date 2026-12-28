@@ -444,6 +444,11 @@ Paragraf § 52 upravuje mechanizmus dočasného aj trvalého zásahu do oprávne
 
 Odsek 2 dopĺňa fakultatívny dôvod pozastavenia - zmenu podmienok, za ktorých bolo povolenie pôvodne vydané, čo umožňuje policajnému útvaru zasiahnuť aj v situáciách, ktoré nedosahujú intenzitu bezprostredného ohrozenia podľa odseku 1, ale predsa len spochybňujú súlad reálnej prevádzky s pôvodne posúdeným a schváleným stavom. Odsek 3 stanovuje, že rozhodnutie o pozastavení musí obsahovať primeranú lehotu na odstránenie zistených nedostatkov, ktorú možno na odôvodnenú žiadosť prevádzkovateľa predĺžiť, čím sa zásah nekoncipuje ako okamžitá a nezvratná likvidácia oprávnenia, ale ako dočasné opatrenie umožňujúce nápravu. Ak však prevádzkovateľ nedostatky v stanovenej lehote neodstráni, odsek 4 predpokladá prísnejší následok v podobe zrušenia samotného povolenia na prevádzkovanie strelnice, čím sa dočasné pozastavenie mení na definitívny zánik oprávnenia. Odsek 5 napokon vylučuje odkladný účinok odvolania proti rozhodnutiam o pozastavení aj o zrušení, čo zodpovedá logike okamžitého presadenia bezpečnostného opatrenia, ktorá sa opakovane vyskytuje v celom zákone pri rozhodnutiach dotýkajúcich sa bezprostrednej bezpečnosti pri manipulácii so strelnými zbraňami.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/8/2018](https://obcan.justice.sk/content/public/item/8aa91d46-31ae-4c6b-957e-93519c302605) — 29. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-8-2018.md)
+  > „kasačný súd poukazuje na to, že dôvodom rozhodnutia o pozastavení strelnice boli dve skutočnosti, a to že jej prevádzkovanie preukázateľne ohrozuje život alebo zdravie osôb, životné prostredie alebo majetok, ako aj skutočnosť, že došlo k zmene podmienok, za ktorých bolo vydané povolenie na prevádzkovanie strelnice, pričom na pozastavenie strelnice postačuje, aby bol naplnený aspoň jeden z dôvodov“
+
 ### § 53
 **Doslovné znenie:**
 > Predbežné zaistenie zbrane, streliva, zbrojného preukazu, preukazu zbrane a zbrojného sprievodného listu
@@ -486,6 +491,12 @@ Paragraf § 54 upravuje formálny inštitút zaistenia, ktorý na rozdiel od pre
 Odsek 2 opäť vylučuje odkladný účinok odvolania, čo zodpovedá preventívnej, bezpečnostne motivovanej povahe zaistenia. Odsek 3 ukladá tomu, kto vec prechováva (nemusí ísť nutne o samotného obvineného, ale napríklad o inú osobu, u ktorej sa zaistená vec fakticky nachádza), povinnosť bezodkladne ju odovzdať do úschovy podľa § 39, pričom pre prípad nesplnenia tejto povinnosti dobrovoľne odsek 4 predpokladá jej vynútené odňatie policajným útvarom. Odsek 5 upravuje mechanizmus vrátenia zaistenej veci po pominutí dôvodov zaistenia (napríklad po zastavení trestného stíhania alebo oslobodzujúcom rozsudku) - vec sa vracia tomu, komu bola zaistená, po predložení potvrdenia o zaistení, avšak s dôležitou výnimkou pre prípad, že táto osoba nie je vlastníkom veci - vtedy sa vec musí vrátiť priamo vlastníkovi, čím sa chráni vlastnícke právo tretej osoby nezávisle od osoby, u ktorej bola vec fyzicky zaistená.
 
 Odsek 6 dopĺňa samostatný, rozšírený dôvod zaistenia týkajúci sa špecificky zbraní kategórie D uvedených v § 7 ods. 1 písm. a), d), i) alebo k) (teda tých zbraní kategórie D, ktoré napriek voľnejšiemu základnému režimu naďalej podliehajú prísnejšej kontrole) a príslušného preukazu zbrane - tu sa zaistenie viaže nielen na vznesenie obvinenia pre trestný čin podľa § 19 ods. 1, ale aj na stratu podmienok bezúhonnosti alebo spoľahlivosti podľa § 19 ods. 2 písm. a), d) alebo e), pričom sa na túto situáciu primerane použijú aj procesné pravidlá odsekov 2 až 5. Táto konštrukcia zabezpečuje, že aj mimo režimu zbrojného preukazu, teda pri zbraniach kategórie D držaných bez zbrojného preukazu, ale s vydaným preukazom zbrane, zostáva zachovaný funkčný mechanizmus preventívneho zaistenia pri strate spoľahlivosti alebo bezúhonnosti ich držiteľa.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžk/25/2017](https://www.nsud.sk/data/att/119/682539.f65eb5.pdf) — 22. 1. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Sžk-25-2017.md)
+  > „Kasačný súd v zhode s právnym názorom krajského súdu uvedeným v napadnutom uznesení konštatuje, že v danom prípade je rozhodnutie o zaistení zbrojného preukazu vydané podľa § 54 ods. 1 zákona č. 190/2003 Z. z. dočasného charakteru, ktorého účinky budú trvať do vydania právoplatného rozhodnutia v trestnom konaní. Takýto druh rozhodnutia je v zmysle § 7 písm. e) SSP vylúčený zo súdneho prieskumu správnym súdom z dôvodu predbežnej a dočasnej povahy rozhodnutia žalovaného.“
+  *Poznámka:* V rozhodnom znení sa zaistenie viazalo na začatie trestného stíhania; platné znenie § 54 ods. 1 hovorí o vznesení obvinenia.
 
 ### § 55
 **Doslovné znenie:**

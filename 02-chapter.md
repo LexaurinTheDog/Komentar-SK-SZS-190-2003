@@ -177,6 +177,13 @@ Zvyšné dôvody sú viazané na konkrétne skupiny zbrojného preukazu a reflek
 
 Odsek 2 vylučuje odkladný účinok odvolania proti rozhodnutiu o odňatí preukazu, čo znamená, že rozhodnutie je vykonateľné bezodkladne po jeho vydaní bez ohľadu na podané odvolanie. Táto úprava je odôvodnená bezpečnostným záujmom - v prípadoch, keď osoba prestala spĺňať zákonné predpoklady na držbu zbrane (napríklad z dôvodu straty spôsobilosti na právne úkony alebo zdravotnej spôsobilosti), by odkladný účinok odvolania umožňoval, aby táto osoba naďalej legálne držala a nosila zbraň počas celého odvolacieho konania, čo by protirečilo samotnému účelu inštitútu odňatia preukazu. Vylúčenie odkladného účinku tak predstavuje typický prejav prevahy verejného záujmu na bezpečnosti nad procesnými garanciami účastníka konania, ktorý však zostáva chránený možnosťou podať odvolanie a domáhať sa preskúmania rozhodnutia, len bez jeho suspenzívneho účinku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/39/2017](https://obcan.justice.sk/content/public/item/4dcb67f9-897d-4f8f-9249-c27cb75b61d8) — 8. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-39-2017.md)
+  > „Správny orgán v zmysle vyššie citovaného § 26 ods. 1 zákona č. 190/2003 Z.z. k rozhodnutiu o odňatí zbrojného preukazu pristúpi obligatórne po tom, čo je daný jeden z dôvodov v predmetnom ustanovení vymedzených.“
+  >
+  > „Pokiaľ teda žalobca podmienku bezúhonnosti právoplatným odsúdením (čo nebolo sporné) prestal spĺňať, bol daný dôvod na odňatie zbrojného preukazu. Je to teda následok predchádzajúceho trestnoprávneho správania sa žalobcu, ktoré zákon č. 190/2003 Z.z. predpokladá.“
+
 ### § 27
 **Doslovné znenie:**
 > Oprávnenia držiteľa zbrojného preukazu
@@ -288,6 +295,12 @@ Tretím okruhom sú povinnosti spojené s prepravou zbrane (odseky 2 a 3, dopĺ�
 Štvrtým okruhom sú explicitné zákazy podľa odseku 4 - zákaz prevodu vlastníctva na neoprávnenú osobu (písm. a), zákaz manipulácie so zbraňou v stave zníženej spôsobilosti vplyvom alkoholu, návykových či psychotropných látok alebo choroby (písm. b), zákaz uchovávania zberateľskej zbrane v stave okamžitého použitia (písm. c), zákaz držania zbrane bez preukazu zbrane (písm. d), zákaz viditeľného nosenia zbrane pri preukaze skupiny A (písm. e, čo odráža koncepciu skrytého nosenia ako spôsobu ochrany bez vyvolania paniky alebo eskalácie), a zákaz ponechania zbrane a streliva vo vozidle bez dohľadu (písm. f). Tieto zákazy dopĺňajú povinnosť podrobiť sa vyšetreniu na ovplyvnenie alkoholom alebo inou návykovou látkou na výzvu príslušníka Policajného zboru podľa písm. i) odseku 1, čím sa vytvára komplexný mechanizmus kontroly spôsobilosti aj v okamihu samotnej manipulácie so zbraňou, nielen pri administratívnom vydaní preukazu.
 
 Osobitnú pozornosť si zasluhuje písmeno k) odseku 1, ktoré ukladá povinnosť viesť záznamovú knihu streliva výlučne držiteľovi skupiny F - zberateľovi, ktorého množstvo nadobúdaného streliva je síce kvantitatívne obmedzené podľa § 27 ods. 5 písm. b), ale zákon navyše vyžaduje priebežnú evidenciu pohybu streliva, čo umožňuje spätnú kontrolu jeho nakladania so strelivom. Napokon odsek 7 stanovuje povinnosť oznámiť prepravcovi (napríklad dopravnej alebo poštovej spoločnosti), že sa mu odovzdáva na prepravu zbraň alebo strelivo, čím sa chráni prepravca pred neúmyselným porušením predpisov o preprave nebezpečného tovaru a zároveň sa zachováva transparentnosť pohybu zbraní v prepravnom reťazci.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Stk/9/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-9-2022.md)
+  > „kasačný súd uvádza, že nie je pravdou, že by poľovná zbraň sťažovateľa nebola v jeho dispozičnej sfére … počas toho, ako ju … zanechal na pohovke na recepcii hotela. Ak by sa pre túto zbraň kedykoľvek vrátil ešte predtým, ako zbraň dočasne zaistila policajná hliadka pre účely stotožnenia jej držiteľa, nebolo oprávneného subjektu, ktorý by mu v dispozícii so zbraňou mohol brániť, napr. vznesením konkurenčnej námietky držby. Nedošlo ani k pozbaveniu držby sťažovateľa protiprávnym konaním tretej osoby.“
+  *Poznámka:* K rozlíšeniu povinnosti zabezpečiť zbraň (§ 28 ods. 1 písm. b) a povinnosti oznámiť stratu zbrane (§ 28 ods. 1 písm. e) pri zbrani zanechanej na verejnom mieste.
 
 ### § 28a
 **Doslovné znenie:**
