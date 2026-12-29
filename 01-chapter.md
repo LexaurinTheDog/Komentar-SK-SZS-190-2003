@@ -215,6 +215,12 @@ Odsek 2 rieši technickú otázku podkategorizácie v rámci kategórie D – ú
 
 Odsek 3 je prakticky mimoriadne významný, pretože aj napriek najmiernejšiemu kategorizačnému režimu stanovuje držiteľom zbrane kategórie D konkrétne povinnosti: mať pri manipulácii so zbraňou pri sebe doklad totožnosti, a u vybraných typov (flobert, expanzná zbraň, znehodnotená zbraň podľa osobitného predpisu, historická palná zbraň so starým zámkovým systémom) aj preukaz zbrane. Zákaz viditeľného nosenia na verejne prístupných miestach (s výnimkou účasti na kultúrnej činnosti podľa § 2 ods. 1 písm. s) a zákaz prepravovania takto nosenej zbrane reagujú na bezpečnostné riziko spojené s tým, že zbrane kategórie D (najmä airsoftové a paintballové zbrane či repliky) môžu byť na prvý pohľad nerozoznateľné od skutočných strelných zbraní a ich verejná demonštrácia môže vyvolať neprimeraný poplach alebo dokonca zásah bezpečnostných zložiek. Odkaz na primerané použitie vybraných ustanovení § 28 (upravujúceho povinnosti pri nosení a používaní zbrane) a § 27 ods. 7 rozširuje na držiteľov zbraní kategórie D niektoré štandardy správania inak typické pre prísnejšie regulované kategórie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urto/5/2016](https://www.nsud.sk/data/att/5b9/590926.f69bbc.pdf) — 4. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-5-2016.md)
+  > „V skutku pod bodom 2) rozsudku sa uvádza, že povinný v čase zastavenia vozidla políciou, mal u seba na skrytom mieste plynovú zbraň Zoraki model 914. Ide o zbraň kategórie „D" podľa § 7 ods. 1 písm. b) zák. č. 190/2003 Z. z. o strelných zbraniach a strelive a o zmene a doplnení niektorých zákonov. Držba tejto plynovej zbrane na území Slovenskej republiky nie je trestným činom.“
+  *Poznámka:* Rozhodnutie v konaní o uznaní a výkone cudzieho rozhodnutia o peňažnej sankcii podľa zákona č. 183/2011 Z. z.
+
 ### § 8
 
 **Doslovné znenie:**
