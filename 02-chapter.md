@@ -30,6 +30,10 @@ Odsek 6 upravuje procesnú povinnosť držiteľa zbrojného preukazu podrobiť s
 
 Novelizačne doplnený odsek 9 reaguje na digitalizáciu verejnej správy a umožňuje posudzujúcemu lekárovi alebo psychológovi zasielať oznámenie o zmene spôsobilosti elektronicky, s podmienkou podpísania kvalifikovaným elektronickým podpisom a predchádzajúcej registrácie do príslušnej elektronickej služby zavedenej policajným útvarom. Táto úprava zjednodušuje a zrýchľuje komunikáciu medzi zdravotníckymi pracovníkmi a políciou, čím prispieva k rýchlejšiemu odhaleniu straty spôsobilosti a zníženiu bezpečnostného rizika spojeného s omeškaním papierovej komunikácie.
 
+**Rozdielny účel psychologických posudkov.** Novší posudok osvedčoval psychickú spôsobilosť držať alebo nosiť zbraň. Starší posudok z trestného konania bol jedným z podkladov na hodnotenie spoľahlivosti. Keďže odpovedali na rozdielne otázky, súd v bode 27 nezistil rozpor, ktorý by v tejto veci vyžadoval ďalšie dokazovanie.
+
+*NS SR, rozsudok zo dňa 31. 7. 2019, [5Sžk/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130161), ECLI:SK:NSSR:2019:3016200519.1.*
+
 ### § 21
 **Doslovné znenie:**
 > Odborná spôsobilosť
@@ -129,6 +133,10 @@ Ustanovenie upravuje obnovu zbrojného preukazu po uplynutí jeho desaťročnej 
 Odsek 2 zavádza podstatné procesné zjednodušenie oproti prvožiadosti - konanie o vydaní nového (obnoveného) preukazu sa síce primerane riadi ustanoveniami § 16 až 20 upravujúcimi prvotné vydanie preukazu, avšak s výnimkou, že preukázanie odbornej spôsobilosti (teda opakovanie skúšky pred skúšobnou komisiou podľa § 21) a psychickej spôsobilosti sa pri obnove spravidla nevyžaduje. Zákon tu vychádza z predpokladu, že odborné vedomosti a zručnosti raz preukázané nemajú tendenciu sa v priebehu desiatich rokov strácať rovnakým spôsobom ako napríklad zdravotný stav, a súčasne z toho, že opakované psychologické vyšetrenie by predstavovalo neprimeranú záťaž bez zodpovedajúceho bezpečnostného prínosu pre všetky skupiny preukazov rovnako. Namiesto toho sa pri obnove preukazu overuje najmä zdravotná spôsobilosť, bezúhonnosť a spoľahlivosť žiadateľa, teda tie predpoklady, ktorých strata je v priebehu desaťročného obdobia najpravdepodobnejšia a zároveň najzávažnejšia z hľadiska bezpečnostného rizika.
 
 Zákon však stanovuje dôležité výnimky z tohto zjednodušenia. Pri držiteľoch skupín C, D a E preukazu (teda preukazov viazaných na výkon zamestnania, poľovníctvo alebo športovú streľbu) sa navyše vyžaduje odôvodnenie pretrvávajúcej potreby naďalej držať alebo nosiť zbraň a strelivo - ide o vecné odôvodnenie, ktoré má zabrániť tomu, aby si osoba ponechávala oprávnenie na zbraň aj po tom, čo pominul dôvod, pre ktorý jej bolo pôvodne priznané (napríklad skončenie zamestnania vyžadujúceho nosenie zbrane, alebo ukončenie výkonu poľovníctva). Osobitne prísnejší režim platí pre držiteľa skupiny A preukazu a pre držiteľa skupiny C preukazu vydaného na výkon zamestnania - u nich sa pri obnove preukazu vyžaduje aj overenie psychickej spôsobilosti, čo zodpovedá vyššiemu bezpečnostnému riziku spojenému s nosením zbrane v stave umožňujúcom okamžité použitie (skupina A) alebo s výkonom zamestnania, pri ktorom sa zbraň bežne nosí a používa (skupina C na výkon zamestnania). Táto diferenciácia dokresľuje princíp proporcionality, na ktorom je celá koncepcia posudzovania spôsobilosti podľa zákona postavená - miera overovania sa odvíja od miery rizika spojeného s konkrétnym spôsobom využívania zbrane.
+
+**Nový preukaz pre skupiny A a E.** Žiadateľ priložil zdravotný aj psychologický posudok. Pri použití ods. 2 krajský súd v bodoch 21 až 28 skúmal, či obstáli dôvody zamietnutia založené na bezúhonnosti a spoľahlivosti. Splnenie týchto podmienok sa pri vydávaní nového preukazu posudzovalo znova.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 12. 9. 2017, [11S/152/2016](https://obcan.justice.sk/content/public/item/461e6236-5520-4afe-9073-f367b4b85734), ECLI:SK:KSTN:2017:3016200519.1.*
 
 ### § 25
 **Doslovné znenie:**
