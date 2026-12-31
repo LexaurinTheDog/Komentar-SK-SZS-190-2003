@@ -67,6 +67,10 @@ Rozlíšenie repliky (písmeno c) a napodobeniny (písmeno d) zbrane je jemné, 
 
 Osobitnú pozornosť si zasluhuje rozlíšenie držania (písmeno m) a nosenia (písmeno n) zbrane – toto rozlíšenie je základom celej systematiky zbrojných preukazov (§ 15), pretože jednotlivé skupiny preukazu oprávňujú buď len na držanie na určenom mieste, alebo aj na nosenie bez väzby na konkrétne miesto. Definícia miesta pobytu (písmeno q) rieši aj cezhraničné situácie, keď žiadateľ nemá trvalý pobyt na Slovensku. Pojem zodpovednej osoby držiteľa zbrojnej licencie (písmeno r) je nosný pre organizačnú zodpovednosť právnických osôb podnikajúcich so zbraňami – aj právnická osoba musí mať fyzickú osobu, ktorá reálne zodpovedá za dodržiavanie povinností pri manipulácii a skladovaní. Definície športovej streľby (písmeno t), sprostredkovateľskej činnosti (písmeno w) a značky zbrane (písmeno x) reflektujú aj požiadavky práva Európskej únie na sledovateľnosť a kontrolu obchodu so zbraňami. Napokon písmená aa) a ab), zavedené novšou novelou, riešia otázku viditeľného nosenia zbrane (relevantné pre zbrane kategórie D podľa § 7 ods. 3) a neaktívneho torza zbrane, ktoré sa odlišuje od znehodnotenej zbrane tým, že k jeho nepoužiteľnosti došlo poškodením alebo degradáciou, nie úmyselným znehodnocovacím zákrokom.
 
+**Rozlíšenie zbrane a streliva v opise skutkov.** V rekapitulácii odsúdenia za nedovolené ozbrojovanie sa pri náleze z februára 2013 uvádza päť použiteľných nábojov ako strelivo podľa odseku 1 písm. g) a upravená pištoľ ako zbraň podľa písm. a). Skutky týkajúce sa streliva a zbrane boli opísané samostatne. Najvyšší súd sa zaoberal najmä zákonnosťou ich zaistenia pri prehliadke.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
 ### § 3
 
 **Doslovné znenie:**
@@ -134,6 +138,14 @@ Odsek 3 vymedzuje zakázané strelivo – ide predovšetkým o strely so zvýše
 - *NS SR* [3Tdo/45/2013](https://www.nsud.sk/data/att/c97/630551.ff2f3a.pdf) — 20. 11. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Tdo-45-2013.md)
   > „Je pravdou, že v čase rozhodovania okresného súdu o predmetnom skutku nadobudla účinnosť novela zákona č. 92/2010 Z. z., podľa ktorej vojenské strelivo bolo vypustené z kategórie zakázaného streliva. Okresný súd mal teda podľa správnosti použiť toto znenie zákona, nakoľko bolo pre obvineného priaznivejšie.“
   *Poznámka:* Týka sa vymedzenia zakázaného streliva v § 4 ods. 3 a jeho zmeny novelou č. 92/2010 Z. z.
+
+**Zaradenie zbrane vo výroku trestného rozsudku.** V skutkovej vete týkajúcej sa konania v roku 2018 sa technické zaradenie zbrane do kategórie A opieralo o odsek 2 písm. b), c), g) a i). V trestnoprávnej kvalifikácii súd odlíšil konanie týkajúce sa hromadne účinnej zbrane od konania týkajúceho sa streliva. Ide o príklad použitia dobovej úpravy v opise skutku. Po prijatí vyhlásenia o vine a pri absencii odvolania v tejto časti odvolací súd správnosť technického zaradenia samostatne nepreskúmaval.
+
+*NS SR, rozsudok zo dňa 26. 2. 2020, [3To/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127468), ECLI:SK:NSSR:2020:9519100067.2.*
+
+**Nedovolená úprava zbrane v skutkovej vete.** Pri skutku z februára 2013 bola upravená pištoľ v opise prevzatom najvyšším súdom zaradená medzi zakázané zbrane kategórie A podľa vtedajšieho odseku 2 písm. g). V dovolacom konaní sa riešila použiteľnosť nálezu pri domovej prehliadke. Technické posúdenie úpravy zbrane dovolací súd samostatne nepreskúmaval.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
 
 ### § 5
 
@@ -366,6 +378,14 @@ Zaujímavé je, že odsek 1 zahŕňa do rovnakého ohlasovacieho režimu aj stre
 
 Odsek 2 stanovuje rovnakú základnú lehotu siedmich pracovných dní ako pri kategórii B, počítanú buď od nadobudnutia vlastníctva, alebo pri dedení od právoplatnosti rozhodnutia o dedičstve, pre ohlásenie nadobudnutia a súčasné predloženie zbrane na zaevidovanie alebo jej odovzdanie do úschovy. Odsek 3 kladie zrkadlovú povinnosť na prevodcu zbrane – písomne ohlásiť prevod vlastníctva v rovnakej lehote, s uvedením osobných údajov nadobúdateľa (odkazom na § 9 ods. 2 písm. a) až c), výrobného čísla zbrane a dátumu predaja. Táto dvojstranná ohlasovacia povinnosť (nadobúdateľ i prevodca) vytvára krížovú kontrolu, ktorá policajnému útvaru umožňuje overiť súlad údajov z oboch strán transakcie bez toho, aby bolo potrebné vydávať osobitné nákupné povolenie.
 
+**Strelivo v opise skutku z roku 2018.** Skutková veta trestného rozsudku odkazovala pri 36 nábojoch na režim odseku 1. V právnej vete súd samostatne uviedol držbu streliva a jeho zadováženie pre iného bez povolenia. Odkaz na odsek 1 treba čítať v jeho dobovom rozsahu, ktorý vymedzoval osoby oprávnené nadobúdať strelivo do vlastníctva. Vzhľadom na prijaté vyhlásenie o vine a rozsah odvolania súd túto časť viny samostatne nepreskúmaval.
+
+*NS SR, rozsudok zo dňa 26. 2. 2020, [3To/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127468), ECLI:SK:NSSR:2020:9519100067.2.*
+
+**Oprávnenie na nadobudnutie streliva v skutkovej vete.** Pri opise neoprávneného zadováženia a prechovávania nábojov do februára 2013 rozhodnutie zaznamenáva absenciu zbrojného preukazu, zbrojnej licencie aj zbrojného sprievodného listu na trvalý vývoz. Odkaz na odsek 1 sa týkal oprávnenia nadobudnúť strelivo do vlastníctva. Pri dovolacom prieskume sa najvyšší súd sústredil na spôsob získania dôkazov.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
 ### § 13
 
 **Doslovné znenie:**
@@ -483,6 +503,10 @@ Osobitne významné je písmeno h) – požiadavka preukázania potreby držať 
   > „Už samotné tieto rozpory, ktoré žalobca ani v odvolacom správnom konaní, ba ani v preskúmavacom súdnom konaní, neodstránil a dostatočne nevysvetlil, sú podľa názoru odvolacieho súdu dôvodom k tomu, aby správne orgány odôvodnenie potreby žalobcu nosiť zbraň považovali za nedôveryhodné, a teda aby ho vyhodnotili ako také, ktoré neodôvodňuje potrebu žalobcu držať zbraň (§ 16 písm. h/ zákona č. 190/2003 Z. z.).“
   *Poznámka:* Rozpory medzi uvádzanými dôvodmi potreby nosiť zbraň (podnikateľská činnosť) a zisteniami daňového úradu.
 
+**Samostatné posúdenie podmienok podľa písm. d) a e).** Pri žiadosti o nový preukaz súd osobitne preveril bezúhonnosť a spoľahlivosť. Psychická spôsobilosť bola nesporná. Posudok predložený na jej preukázanie sám nevyriešil, či žiadateľ dáva záruku, že zbraň nezneužije (body 20 až 28).
+
+*NS SR, rozsudok zo dňa 31. 7. 2019, [5Sžk/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130161), ECLI:SK:NSSR:2019:3016200519.1.*
+
 ### § 17
 
 **Doslovné znenie:**
@@ -578,3 +602,11 @@ Odsek 2 vymedzuje druhú, samostatnú podmienku – spoľahlivosť – ktorá za
 
 - *NS SR* [7Sžk/39/2017](https://obcan.justice.sk/content/public/item/4dcb67f9-897d-4f8f-9249-c27cb75b61d8) — 8. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-39-2017.md)
   > „Najvyšší súd zastáva názor, že odňatie zbrojného preukazu nie je sankciou, a teda v danom prípade uloženie trestu v trestnom konaní a súčasne odňatie zbrojného preukazu v konaní administratívnom z dôvodu právoplatného odsúdenia za trestný čin taxatívne vymedzený v § 19 ods. 1 písm. a/ zákona č. 190/2003 Z.z. bolo možné. Jedná sa totiž o opatrenie administratívnej povahy k prijatiu ktorého pristúpi správny orgán po tom, čo má bezpečne preukázané, že sa držiteľ zbrojného preukazu dopustil konania zakladajúceho dôvod na odňatie zbrojného preukazu.“
+
+**Dôkazná hodnota podozrení a oslobodenia.** Krajský súd v bodoch 26 a 29 nepovažoval samotné podozrenie ani oslobodzujúci rozsudok za dostatočný podklad nepriaznivého záveru. Pri spoľahlivosti sa oprel o psychologický posudok a správu z probačného dohľadu. Bezúhonnosť hodnotil oddelene podľa právoplatného odsúdenia za násilný čin. Číselný odkaz na § 241 Trestného zákona v bode 24 nezodpovedá opísanému poškodeniu cudzej veci.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 12. 9. 2017, [11S/152/2016](https://obcan.justice.sk/content/public/item/461e6236-5520-4afe-9073-f367b4b85734), ECLI:SK:KSTN:2017:3016200519.1.*
+
+**Rozdiel medzi odsúdením a hodnotením rizika.** Pri bezúhonnosti podľa vtedajšieho ods. 1 písm. b) bolo rozhodujúce právoplatné odsúdenie aj pri účasti vo forme objednávateľstva. Pri spoľahlivosti podľa ods. 2 písm. f) kasačný súd pripísal policajným zisteniam podpornú váhu popri posudku, správe z dohľadu a povahe činu, za ktorý bol žiadateľ odsúdený. Z bodov 22 až 27 nevyplýva, že by na záver o nespoľahlivosti postačovala samotná evidencia podozrenia.
+
+*NS SR, rozsudok zo dňa 31. 7. 2019, [5Sžk/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130161), ECLI:SK:NSSR:2019:3016200519.1.*
